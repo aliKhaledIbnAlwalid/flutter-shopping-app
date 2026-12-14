@@ -27,3 +27,7 @@ Flutter · Material 3 · flutter_localizations (.arb) · intl
 flutter pub get
 flutter run
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
